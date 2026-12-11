@@ -1,0 +1,84 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Varandas, Rui": {
+      "orcid": "0000-0002-0237-3412"
+    },
+    "Silveira, Inês": {
+      "orcid": "0000-0003-0675-3444"
+    },
+    "Gamboa, Hugo": {
+      "orcid": "0000-0002-4022-7424"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.28184417.v3",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.cmpb.2025.108863",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001456",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001456",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "Foundation for Science and Technology",
+      "award_number": "PD/BDE/150304/2019"
+    }
+  ],
+  "title": "Attention and Cognitive Workload",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "1.09 GB (15 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "A BIDS-NIRS conversion of the public Cognitive Lab release on attention and cognitive workload. The release holds raw continuous-wave fNIRS recordings (red 660 nm and infrared 860 nm light intensity at two frontal sites, AF7 and AF8) from 8 participants, 14 recordings in total, sampled at 1000 Hz. The data were collected with PLUX biosignalsplux devices while participants performed standard cognitive tasks, to support research on attention and cognitive processes.",
+  "methods_description": "Physiological signals were recorded with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 1000 Hz, 16-bit resolution (24-bit for fNIRS). The fNIRS sensors measured raw red and infrared light intensity at frontal sites AF7 and AF8. Text tables were converted to SNIRF 1.1 continuous-wave amplitude channels without filtering or resampling.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+    },
+    {
+      "term": "cognitive workload"
+    },
+    {
+      "term": "biosignals"
+    },
+    {
+      "term": "prefrontal cortex"
+    },
+    {
+      "term": "SNIRF"
+    }
+  ],
+  "source_hash": "9835c6158cf388f734110e4156c1f56adacfff56d6202cb580292bd54a4962b0"
+}
