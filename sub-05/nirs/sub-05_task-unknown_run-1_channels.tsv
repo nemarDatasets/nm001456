@@ -1,0 +1,5 @@
+name	type	source	detector	wavelength_nominal	units	status
+S1_D1 660	NIRSCWAMPLITUDE	S1	D1	660.0	n/a	good
+S1_D1 860	NIRSCWAMPLITUDE	S1	D1	860.0	n/a	good
+S2_D2 660	NIRSCWAMPLITUDE	S2	D2	660.0	n/a	good
+S2_D2 860	NIRSCWAMPLITUDE	S2	D2	860.0	n/a	good

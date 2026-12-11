@@ -1,0 +1,39 @@
+{
+  "Name": "Attention and Cognitive Workload",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Varandas, Rui",
+    "Silveira, Inês",
+    "Gamboa, Hugo"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.6084/m9.figshare.28184417.v3",
+    "https://figshare.com/articles/dataset/Attention_and_Cognitive_Workload_Dataset/28184417",
+    "https://doi.org/10.1016/j.cmpb.2025.108863"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "3516bf8f92",
+      "CodeURL": "https://github.com/nemarDatasets/nm000863/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://figshare.com/articles/dataset/Attention_and_Cognitive_Workload_Dataset/28184417",
+      "DOI": "10.6084/m9.figshare.28184417.v3",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.cmpb.2025.108863).",
+  "EthicsApprovals": [
+    "Written informed consent was obtained before participation according to the approved protocol by the Ethics Committee of the NOVA University of Lisbon."
+  ],
+  "Funding": [
+    "Foundation for Science and Technology, PD/BDE/150304/2019"
+  ],
+  "Version": "1.0.0"
+}
