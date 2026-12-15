@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Attention and Cognitive Workload",
+  "description": "This dataset contains fNIRS recordings from 8 participants (aged 20-27) performing standard cognitive tasks designed to probe attention and cognitive workload. Raw red (660 nm) and infrared (860 nm) light intensity was recorded at 1000 Hz from two forehead sensors (AF7, AF8) using PLUX biosignalsplux devices. This is a BIDS-NIRS (SNIRF) conversion of the public figshare release, which belongs to the Cognitive Lab collection of biosignals and HCI features.",
+  "methods_description": "Physiological signals were recorded with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 1000 Hz and 16-bit resolution (24-bit for fNIRS). Two fNIRS sensors (AF7, AF8) recorded raw red and infrared light intensity. Tables were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Varandas, Rui": {
       "orcid": "0000-0002-0237-3412"
@@ -12,6 +17,28 @@
       "orcid": "0000-0002-4022-7424"
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "attention"
+    },
+    {
+      "term": "cognitive workload"
+    },
+    {
+      "term": "biosignals"
+    },
+    {
+      "term": "human-computer interaction"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.28184417.v3",
@@ -40,45 +67,20 @@
       "award_number": "PD/BDE/150304/2019"
     }
   ],
-  "title": "Attention and Cognitive Workload",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "1.09 GB (15 files)"
   ],
   "formats": [
+    ".html",
     ".json",
+    ".md",
     ".snirf",
     ".tsv"
-  ],
-  "description": "A BIDS-NIRS conversion of the public Cognitive Lab release on attention and cognitive workload. The release holds raw continuous-wave fNIRS recordings (red 660 nm and infrared 860 nm light intensity at two frontal sites, AF7 and AF8) from 8 participants, 14 recordings in total, sampled at 1000 Hz. The data were collected with PLUX biosignalsplux devices while participants performed standard cognitive tasks, to support research on attention and cognitive processes.",
-  "methods_description": "Physiological signals were recorded with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 1000 Hz, 16-bit resolution (24-bit for fNIRS). The fNIRS sensors measured raw red and infrared light intensity at frontal sites AF7 and AF8. Text tables were converted to SNIRF 1.1 continuous-wave amplitude channels without filtering or resampling.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Attention",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
-    },
-    {
-      "term": "cognitive workload"
-    },
-    {
-      "term": "biosignals"
-    },
-    {
-      "term": "prefrontal cortex"
-    },
-    {
-      "term": "SNIRF"
-    }
   ],
   "source_hash": "9835c6158cf388f734110e4156c1f56adacfff56d6202cb580292bd54a4962b0"
 }
