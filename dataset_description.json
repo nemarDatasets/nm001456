@@ -25,7 +25,7 @@
         {
             "URL": "https://figshare.com/articles/dataset/Attention_and_Cognitive_Workload_Dataset/28184417",
             "DOI": "10.6084/m9.figshare.28184417.v3",
-            "Version": "1"
+            "Version": "3"
         }
     ],
     "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.cmpb.2025.108863).",
@@ -35,5 +35,5 @@
     "Funding": [
         "Foundation for Science and Technology, PD/BDE/150304/2019"
     ],
-    "Version": "1.0.0"
+    "Version": "1.0.1"
 }

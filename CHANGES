@@ -1,2 +1,5 @@
+1.0.1 2026-12-16
+  - Updated README to match the exact dataset files (8 participants with 5 F / 3 M and ages 20-27 in participants.tsv, 14 SNIRF recordings totaling 8.103 h, 4 NIRSCWAMPLITUDE channels per recording across 2 source-detector pairs x 2 wavelengths = 56 total channel entries, 1000 Hz, no sessions, and explicitly noting that no code/ or sourcedata/ directory is bundled) and aligned SourceDatasets[0].Version with figshare v3 in dataset_description.json.
+
 1.0.0 2026-12-15
   - Clean-history BIDS release with scrubbed recording headers, regular-Git NeuralReport QC, and verified SourceDatasets/EthicsApprovals.
