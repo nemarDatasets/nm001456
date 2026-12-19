@@ -3,11 +3,11 @@
     "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
   },
   "age": {
-    "Description": "Age of the participant, from the release file sourcedata/figshare_28184417/D1_subject-info.csv (column 'Age'); the associated paper states the ages in years",
+    "Description": "Age of the participant, from the release file the upstream Figshare archive",
     "Units": "year"
   },
   "sex": {
-    "Description": "Sex of the participant, from the release file sourcedata/figshare_28184417/D1_subject-info.csv (column 'Gender*'); codes as defined by the file's footnote '*F: female, M: male'",
+    "Description": "Sex of the participant, from the release file the upstream Figshare archive",
     "Levels": {
       "F": "female",
       "M": "male"

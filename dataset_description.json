@@ -17,7 +17,6 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "3516bf8f92",
-      "CodeURL": "https://github.com/nemarDatasets/nm000863/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS"
     }
   ],
