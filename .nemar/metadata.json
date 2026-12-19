@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Attention and Cognitive Workload",
-  "description": "This dataset provides fNIRS recordings from 8 participants performing cognitive tasks such as N-back, mental subtraction and a Python tutorial, to study attention and cognitive workload. Signals were acquired with PLUX biosignalsplux sensors at 1000 Hz and converted to BIDS-NIRS (SNIRF) from the original figshare release. The 14 recordings total about 8.1 hours, with 4 continuous-wave amplitude channels (660 and 860 nm) each.",
-  "methods_description": "Physiological signals were recorded with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 1000 Hz, with 16-bit resolution (24-bit for fNIRS). Two fNIRS sensors placed at frontal sites recorded red (660 nm) and infrared (860 nm) light intensity. Raw intensities were converted unchanged to SNIRF 1.1 CW amplitude channels.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 8 participants performing cognitive tasks such as N-back, mental subtraction, and a Python tutorial, collected to investigate attention and cognitive workload. Continuous-wave fNIRS was recorded with PLUX biosignalsplux sensors at 1000 Hz (2 sensors, 660 and 860 nm). This is a BIDS-NIRS (SNIRF) conversion of the public figshare release.",
+  "methods_description": "Physiological signals were recorded with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 1000 Hz and 16-bit resolution (24-bit for fNIRS). Raw red (660 nm) and infrared (860 nm) light intensity were recorded from two frontal sensors and converted to SNIRF CW amplitude channels without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,6 +22,11 @@
       "term": "fNIRS"
     },
     {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
       "term": "cognitive workload"
     },
     {
@@ -31,15 +36,7 @@
       "term": "N-back"
     },
     {
-      "term": "mental arithmetic"
-    },
-    {
       "term": "biosignals"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -86,5 +83,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "e15627ebbf7584b39f70fc7be57d4f614f3317f028ec177c5665710cf8a24b41"
+  "source_hash": "b083c64198d3d678570bad5e36dac9476277dda4f4a0968f69cfd7c8439e3590"
 }
