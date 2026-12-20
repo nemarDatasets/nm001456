@@ -1,3 +1,7 @@
+1.0.4	2026-12-20
+  - Added a Directory layout section to README listing the exact root, sub-01..sub-08 nirs/ and derivatives/neuralreport/ files on disk.
+  - Verified LICENSE is the official NEMAR CC-BY-4.0 text and bumped Version to 1.0.4.
+
 1.0.3	2026-12-20
   - Rewrote garbled Contents bullet in README as a single plain sentence describing the 14 SNIRF recordings.
   - Wrote official NEMAR CC-BY-4.0 LICENSE file and cleaned GeneratedBy converter label.

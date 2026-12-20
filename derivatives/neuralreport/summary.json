@@ -1,7 +1,7 @@
 {
   "qc_passed": true,
   "generated_at": "2026-12-11T20:44:12+00:00",
-  "dataset_id": "nm000863",
+  "dataset_id": "nm001456",
   "dataset_title": "Attention and Cognitive Workload",
   "modality": "fnirs",
   "wrapper_class": "BidsFnirs",

@@ -24,6 +24,24 @@ While executing the proposed tasks, the participants' physiological signals were
 - Other files in the upstream release (32 CSV files, 1 Numbers file, and other non-fNIRS modalities such as EEG, ECG, EDA, RIP, ACC, keyboard/mouse) were not converted and remain available from the source repository.
 - This release contains 14 raw continuous-wave fNIRS SNIRF recordings (4 amplitude channels at 1000 Hz from 8 participants) along with BIDS sidecars and automated quality-control summaries under `derivatives/neuralreport/`; original upstream files are available at https://doi.org/10.6084/m9.figshare.28184417.v3.
 
+## Directory layout
+
+Files present at the root of this dataset:
+
+- `README`, `CHANGES`, `LICENSE`, `dataset_description.json`, `participants.tsv`, `participants.json`
+- Hidden repository files: `.bidsignore`, `.gitattributes`, `.gitignore`, `.github/`, `.nemar/`
+
+Subject folders `sub-01` to `sub-08`, each with only a `nirs/` folder (no `ses-*` folders):
+
+- `sub-XX_coordsystem.json` and `sub-XX_optodes.tsv` (one each per participant)
+- `sub-XX_task-unknown_run-N_nirs.snirf` (raw SNIRF recording), `sub-XX_task-unknown_run-N_nirs.json` (sidecar), and `sub-XX_task-unknown_run-N_channels.tsv` (channel table), one set per run
+- Runs: `run-1` for all 8 participants; `run-2` additionally for `sub-01`, `sub-04`, `sub-05`, `sub-06`, `sub-07`, `sub-08` (14 SNIRF files in total)
+- No `scans.tsv` and no `events.tsv` files are present.
+
+Derivatives:
+
+- `derivatives/neuralreport/`: `README.md`, `dataset_description.json`, `report.html`, `summary.json` (automated quality-control report).
+
 ## Participants
 
 From `participants.tsv` (8 participants):

@@ -1,13 +1,13 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "BIDS participant identifier (sub-01 through sub-08)"
   },
   "age": {
-    "Description": "Age of the participant, from the release file the upstream Figshare archive",
+    "Description": "Participant age in years, from the upstream Figshare release",
     "Units": "year"
   },
   "sex": {
-    "Description": "Sex of the participant, from the release file the upstream Figshare archive",
+    "Description": "Participant sex, from the upstream Figshare release",
     "Levels": {
       "F": "female",
       "M": "male"
