@@ -15,7 +15,7 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter",
       "Version": "3516bf8f92",
       "Description": "Conversion of the public release to BIDS-NIRS"
     }
@@ -34,5 +34,5 @@
   "Funding": [
     "Foundation for Science and Technology, PD/BDE/150304/2019"
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.3"
 }

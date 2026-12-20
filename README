@@ -22,7 +22,7 @@ While executing the proposed tasks, the participants' physiological signals were
 - Recordings converted: 14 of 14 selected fNIRS table files from the source release; 8 participants; total duration 8.103 h (486.2 min).
 - Per recording (`nirs/`): `*_nirs.snirf`, `*_nirs.json`, `*_channels.tsv`. Per participant (`nirs/`): `*_coordsystem.json`, `*_optodes.tsv`.
 - Other files in the upstream release (32 CSV files, 1 Numbers file, and other non-fNIRS modalities such as EEG, ECG, EDA, RIP, ACC, keyboard/mouse) were not converted and remain available from the source repository.
-- No `upstream source (10.6084/m9.figshare.28184417.v3, not bundled here) or `upstream source (10.6084/m9.figshare.28184417.v3, not bundled here) directory is bundled in this release. Automated quality-control summaries are provided under `derivatives/neuralreport/`.
+- This release contains 14 raw continuous-wave fNIRS SNIRF recordings (4 amplitude channels at 1000 Hz from 8 participants) along with BIDS sidecars and automated quality-control summaries under `derivatives/neuralreport/`; original upstream files are available at https://doi.org/10.6084/m9.figshare.28184417.v3.
 
 ## Participants
 
