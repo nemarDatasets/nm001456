@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Attention and Cognitive Workload",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 8 participants performing cognitive tasks such as N-back, mental subtraction, and a Python tutorial, collected to investigate attention and cognitive workload. Continuous-wave fNIRS was recorded with PLUX biosignalsplux sensors at 1000 Hz (2 sensors, 660 and 860 nm). This is a BIDS-NIRS (SNIRF) conversion of the public figshare release.",
-  "methods_description": "Physiological signals were recorded with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 1000 Hz and 16-bit resolution (24-bit for fNIRS). Raw red (660 nm) and infrared (860 nm) light intensity were recorded from two frontal sensors and converted to SNIRF CW amplitude channels without filtering or resampling.",
+  "description": "This dataset provides continuous-wave fNIRS recordings from 8 participants performing cognitive tasks (N-back, mental subtraction, Python tutorial) designed to probe attention and cognitive workload. It is a BIDS-NIRS conversion of a public figshare release, comprising 14 SNIRF recordings of 4 amplitude channels (660 and 860 nm) sampled at 1000 Hz, with sidecars and automated quality-control summaries. Other modalities in the original release (EEG, ECG, EDA, RIP, ACC, keyboard/mouse) were not converted.",
+  "methods_description": "Physiological signals were recorded with two PLUX biosignalsplux devices at 1000 Hz and 16-bit resolution (24-bit for fNIRS), using fNIRS sensors placed near frontal sites AF7/AF8. Raw red (660 nm) and infrared (860 nm) light intensities were written unchanged to SNIRF 1.1 as CW amplitude channels, with no filtering, resampling, or cropping.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,11 +22,6 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "cognitive workload"
     },
     {
@@ -37,6 +32,16 @@
     },
     {
       "term": "biosignals"
+    },
+    {
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -83,5 +88,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "b083c64198d3d678570bad5e36dac9476277dda4f4a0968f69cfd7c8439e3590"
+  "source_hash": "367fb09dc7982083515f580b3bc856ca72f3867afc4a8c7c282379c757c0e56a"
 }
