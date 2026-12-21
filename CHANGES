@@ -1,5 +1,8 @@
+1.0.6	2026-12-21
+  - Scrubbed internal identifiers from CHANGES and NeuralReport QC summary/report; bumped Version to 1.0.6.
+
 1.0.5	2026-12-21
-  - Removed internal FactsProvenance blocks from all *_nirs.json sidecars (14 files) and bumped Version to 1.0.5.
+  - Removed internal provenance metadata from all *_nirs.json sidecars (14 files) and bumped Version to 1.0.5.
 
 1.0.4	2026-12-20
   - Added a Directory layout section to README listing the exact root, sub-01..sub-08 nirs/ and derivatives/neuralreport/ files on disk.
@@ -17,4 +20,4 @@
 
 1.0.0	2026-12-15
   - Clean-history BIDS release with scrubbed recording headers, regular-Git NeuralReport QC, and verified SourceDatasets/EthicsApprovals.
-  - Removed nm000863 CodeURL, removed sourcedata ref in participants.json, and clarified README Contents.
+  - Removed invalid GeneratedBy CodeURL, removed sourcedata ref in participants.json, and clarified README Contents.
