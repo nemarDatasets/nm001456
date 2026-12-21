@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Attention and Cognitive Workload",
-  "description": "This dataset contains continuous-wave fNIRS recordings from 8 participants, acquired with two PLUX biosignalsplux sensors at 1000 Hz while participants performed cognitive tasks such as N-back, mental subtraction and a Python tutorial. It is a BIDS-NIRS (SNIRF 1.1) conversion of the public figshare release of the Cognitive Lab data. It provides 14 raw recordings with 4 amplitude channels each (660 and 860 nm), about 8.1 hours in total.",
-  "methods_description": "Physiological signals were recorded with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 1000 Hz, with 16-bit resolution (24-bit for fNIRS). The fNIRS sensors, placed around the F7 and F8 positions, recorded red (660 nm) and infrared (860 nm) light intensity. The source tables were converted to SNIRF without filtering, resampling or rescaling.",
+  "description": "This dataset contains continuous-wave fNIRS recordings from 8 participants performing cognitive tasks such as N-back, mental subtraction, and a Python tutorial. Signals were acquired with PLUX biosignalsplux sensors at 1000 Hz, giving 4 amplitude channels (660 and 860 nm) per recording across 14 runs. It is a BIDS-NIRS (SNIRF) conversion of the public figshare release, intended for research on attention and cognitive workload.",
+  "methods_description": "Physiological signals were recorded with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 1000 Hz, with 16-bit resolution (24-bit for fNIRS). The fNIRS sensors were placed over the frontal region near F7/F8 (AF7/AF8) and recorded red (660 nm) and infrared (860 nm) light intensity. Raw tables were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,11 +22,6 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "cognitive workload"
     },
     {
@@ -34,6 +29,9 @@
     },
     {
       "term": "N-back"
+    },
+    {
+      "term": "biosignals"
     },
     {
       "term": "SNIRF"
@@ -83,5 +81,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "f330dc485c4ee0c0e7a5fd22d6fa1f491e832ad91d2c2e4c86bd02062f5e0c36"
+  "source_hash": "e8525f05e9c20d74ef8f2dbc3ed8363f1dc1122ac24587255e07322990643395"
 }
